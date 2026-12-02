@@ -1,0 +1,20 @@
+name: Check
+
+# Runs on every push and pull request: the Python files must compile and the add-on must build.
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compile the Python files
+        run: python -m compileall -q addon
+      - name: Build the add-on
+        run: python build.py
