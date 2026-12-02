@@ -21,17 +21,27 @@ Record the sound of one application, the sound of NVDA and the microphone, in an
 
 ### Recording settings
 Open the recording settings window to choose what to record and how to save it. It only sets things up, recording is started with its own command.
+
 - Record an application: the one you are using when the recording starts, any application that is open, or all applications without NVDA.
+
 - Record NVDA: its speech and its sounds.
+
 - Record the microphone: the default one or another.
+
 - A volume (0 to 200 percent) for each of them.
+
 - Save as: one mixed file, a separate file for each source, or both.
+
 - MP3 quality from 128 to 320 kbps, and the folder where the files are saved.
+
 - A rising tone when the recording starts and a falling one when it ends, and the spoken announcements. Each can be switched off.
 
 ### Starting, stopping and pausing
+
 - Start or stop the recording with the saved settings: one command does both.
+
 - Pause the recording or continue it: one command does both. Nothing is recorded while it is paused, and the file has no gap.
+
 - Say how long the recording has been running.
 
 The announcement and the start tone are played together, before the recording begins. The end tone and the announcement that it stopped are played after it ends. The same goes for pausing and continuing. So none of them is part of the recording. Anything else NVDA says while recording is part of the NVDA track.
@@ -42,12 +52,19 @@ Recording one application or NVDA needs Windows 11, or Windows 10 build 20348 or
 
 ## Commands
 Only one command has a default key. Assign keys to the others in the NVDA menu, Preferences, Input gestures, Roadbird Audio Tools.
+
 - NVDA+Shift+V: volume control on or off.
+
 - Open the application audio devices window.
+
 - Mute or unmute the microphone for the application you are using.
+
 - Open the recording settings window.
+
 - Start or stop a recording with the saved settings.
+
 - Pause or continue the recording.
+
 - Say how long the recording has been running.
 
 ## Copyright and license

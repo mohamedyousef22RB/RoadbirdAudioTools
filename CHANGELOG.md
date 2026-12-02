@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.1
+- Fixed the help file of the add-on: the lists of the recording settings and of the commands were shown as one paragraph.
+
 ## 1.0.0
 First official release.
 - Volume control for each application, with the state and volume spoken while moving between applications.
